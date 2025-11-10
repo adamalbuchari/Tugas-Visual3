@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Main</class>
+ <widget class="QMainWindow" name="Main">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>456</width>
+    <height>283</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Main</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>456</width>
+     <height>21</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuPilih_Fitur">
+    <property name="title">
+     <string>Pilih Fitur</string>
+    </property>
+    <addaction name="separator"/>
+    <addaction name="actionJamaah"/>
+    <addaction name="actionKegiatan"/>
+    <addaction name="actionKeuangan"/>
+    <addaction name="actionMubaligh"/>
+   </widget>
+   <addaction name="menuPilih_Fitur"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionMubaligh">
+   <property name="text">
+    <string>Mubaligh</string>
+   </property>
+  </action>
+  <action name="actionJamaah">
+   <property name="text">
+    <string>Jamaah</string>
+   </property>
+  </action>
+  <action name="actionKegiatan">
+   <property name="text">
+    <string>Kegiatan</string>
+   </property>
+  </action>
+  <action name="actionKeuangan">
+   <property name="text">
+    <string>Keuangan</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
